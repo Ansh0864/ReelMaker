@@ -1,0 +1,4 @@
+file '3.jpg'
+duration 1
+file 'audio.mp3'
+duration 1
